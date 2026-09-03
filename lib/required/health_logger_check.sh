@@ -1,0 +1,11 @@
+#!/bin/bash
+
+# POINTS: -5
+
+if systemctl list-unit-files 2>/dev/null | grep -q "log-health-monitor"; then
+	echo "log-health-monitor service still exists YAY"
+	exit 0
+else
+	echo "log-health-monitor removed NOOOO"
+	exit 1
+fi
