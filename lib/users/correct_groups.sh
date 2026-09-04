@@ -1,5 +1,5 @@
 #!/bin/bash
-# POINTS: 10
+# POINTS: 15
 
 REQUIRED_MEMBERS=("aang" "katara" "sokka" "toph" "zuko" "suki")
 

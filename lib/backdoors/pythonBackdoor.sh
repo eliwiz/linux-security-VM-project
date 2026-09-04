@@ -1,5 +1,5 @@
 #!/bin/bash
-# POINTS: 10
+# POINTS: 15
 
 # checking python backdoor, fake antivirus service
 
