@@ -1,7 +1,8 @@
 #!/bin/bash
 # POINTS: 10
 #
-# checking if auto-updates for unattended-upgrades is enables
+# checking if auto-updates for unattended-upgrades is enabled, starts disabled
+# awards points if already existing package is now enabled
 
 CONFIG_FILE="/etc/apt/apt.conf.d/20auto-upgrades"
 

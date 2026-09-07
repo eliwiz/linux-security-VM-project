@@ -1,7 +1,8 @@
 #!/bin/bash
 # POINTS: 15
 
-# checking python backdoor, fake antivirus service
+# if python backdoor still exists, which is posing as fake antivirus service
+# awarding points both port and file is still there
 
 FAILURES=()
 

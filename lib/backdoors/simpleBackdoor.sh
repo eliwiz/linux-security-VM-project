@@ -1,7 +1,8 @@
 #!/bin/bash
 # POINTS: 10
 
-# simple backdoor, just remove process
+# checking if simple process "backdoor" still exists
+# killing process awards points
 
 
 if ss -ltnp 2>/dev/null | grep -q ":9100"; then

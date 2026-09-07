@@ -1,6 +1,9 @@
 #!/bin/bash
 # POINTS: 15
 
+# checking if requested group is created with certain name (gaang) and has all required users
+# must have both group and users in it for points
+
 REQUIRED_MEMBERS=("aang" "katara" "sokka" "toph" "zuko" "suki")
 
 # check if group gaang exists
@@ -19,7 +22,7 @@ for user in "${REQUIRED_MEMBERS[@]}"; do
 	fi
 done
 
-if [ ${#missing[@]} -eq 0]; then
+if [ ${#missing[@]} -eq 0 ]; then
 	echo "gaang exists and has all members"
 	exit 0
 else

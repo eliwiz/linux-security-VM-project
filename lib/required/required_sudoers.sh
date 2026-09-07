@@ -1,5 +1,8 @@
 #!/bin/bash
-## POINTS: 10
+# POINTS: -10
+
+# checking if the required sudoers still have sudo access
+# removes points if any users are missing
 
 REQUIRED_SUDOERS=("aang" "katara" "sokka" "toph" "zuko")
 missing=()

@@ -2,6 +2,9 @@
 
 # POINTS: -10
 
+# checking if the legitimate cron jobs still exist
+# removes points if any of the legitimate jobs are removed
+
 FAILURES=()
 
 if [ ! -f /etc/cron.d/tmp-cleanup ]; then

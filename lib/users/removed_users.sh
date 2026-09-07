@@ -1,5 +1,9 @@
 #!/bin/bash
 # POINTS: 10
+
+# checking if all unauthorized users have been removed from the device
+# awards points once they have all been removed
+
 SHOULD_BE_DELETED=("azula" "appa" "flameo_hot_man" "admin" "cabbage" "momo" "ozai")
 still_exists=()
 

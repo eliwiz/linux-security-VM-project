@@ -1,0 +1,5 @@
+# Shell scripts must keep LF endings so they run on the Linux VM even when
+# edited on Windows. Without this, CRLF breaks the shebang ("bad interpreter").
+*.sh text eol=lf
+setup.sh text eol=lf
+config.sh text eol=lf
