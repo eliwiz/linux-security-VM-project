@@ -39,7 +39,7 @@ CHECK_TIMEOUT="${CHECK_TIMEOUT:-20}"        # seconds; stops a hung check
 
 # --- sound ------------------------------------------------------------------
 SOUND_ENABLED="${SOUND_ENABLED:-1}"         # 0 disables all audio
-DESKTOP_USER="${DESKTOP_USER:-black}"       # whose speakers we play into
+DESKTOP_USER="${DESKTOP_USER:-root}"       # whose speakers we play into
 
 # ---------------------------------------------------------------------------
 # helpers
